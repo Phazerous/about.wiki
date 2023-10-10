@@ -7,3 +7,7 @@ Being a Java developer, I struggled a little with examples in C++ and other lang
 Yesterday, when trying to differentiate between the factory method and abstract factory, I found myself lost without proper examples. I sought assistance from ChatGPT and scoured Stack Overflow. This exercise made me realize that while many hail the "Gang of Four" as indispensable, it might not be the best resource today. With the evolution of programming languages and the onset of specific features catering to patterns, practical and contemporary examples are essential.
 
 The Refactoring Guru website, in my opinion, offers a more current and comprehensible approach. Despite not being the "bible" for developers, it encompasses all the patterns detailed in the book. Given this, I've decided to set the "Gang of Four" book aside for now. Its significance during its release in 1994 is undeniable, but today, there are more accessible resources available. This is my takeaway from the book, the challenges I faced, and the decision I've arrived at.
+
+**Conclusion**: I will stick to Refactoring Guru, because it provides information in relevant, easy and demonstrative way, provides examples, pictures and simple real world analogies, also provide the code snippets in different languages, so it's not a problem for anyone to understand it without knowing C++, Smalltalk and other languages, that included in the original book.
+
+If the website didn't exist, I would for sure go for GoF book. But the second resource is much convenient and useful for me.
